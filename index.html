@@ -1,0 +1,342 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Portofolio Kemitraan - Les Aullian Achmad Argito</title><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=block" rel="stylesheet"><style>
+@page { size: 1920px 1080px; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; letter-spacing: normal !important; }
+:root {
+  --paper: #F3F0E8; --paper2: #E9E4D8; --ink: #15201B; --forest: #0F3A2C; --forest2: #1F5A46;
+  --copper: #B5602A; --muted: #56625B; --rule: #CBC4B5; --sage: #DCE4DA; --white: #FFFFFF;
+}
+html, body { background: var(--paper); }
+body { font-family: 'Manrope', 'Segoe UI', sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.slide { width: 1920px; height: 1080px; position: relative; overflow: hidden; page-break-after: always; background: var(--paper); }
+.slide:last-child { page-break-after: auto; }
+.dark { background: var(--forest); color: #F3F0E8; }
+.disp { font-family: 'Space Grotesk', 'Bahnschrift', sans-serif; }
+.mono { font-family: 'IBM Plex Mono', Consolas, monospace; }
+h1 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 66px; line-height: 1.04; color: var(--forest); }
+.dark h1 { color: #F3F0E8; }
+h2 { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 30px; line-height: 1.15; color: var(--forest); }
+.dark h2 { color: #F3F0E8; }
+p, li { font-size: 23px; line-height: 1.45; }
+.muted { color: var(--muted); }
+.cu { color: var(--copper); }
+.abs { position: absolute; }
+.foot { position: absolute; left: 96px; right: 96px; bottom: 34px; display: flex; justify-content: space-between; align-items: center;
+  font-family: 'IBM Plex Mono', monospace; font-size: 16px; color: var(--muted); }
+.dark .foot { color: #A9BDB3; }
+.foot .pg { display: flex; align-items: center; gap: 12px; }
+.foot .pg i { width: 12px; height: 12px; border-radius: 50%; border: 2px solid currentColor; display: inline-block; }
+.tag { font-family: 'IBM Plex Mono', monospace; font-size: 18px; font-weight: 500; color: var(--forest2); border: 2px solid var(--forest2);
+  border-radius: 999px; padding: 4px 16px; display: inline-block; }
+.dark .tag { color: #CFE0D6; border-color: #CFE0D6; }
+.ph { position: absolute; overflow: hidden; border-radius: 14px; background: #ccc; }
+.ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ph .cap { position: absolute; left: 14px; bottom: 14px; right: auto; max-width: calc(100% - 28px); background: rgba(255,255,255,.92); color: var(--ink);
+  font-size: 16px; line-height: 1.3; padding: 7px 12px; border-radius: 8px; font-family: 'Manrope', sans-serif; font-weight: 600; }
+.bg { position: absolute; inset: 0; }
+.bg img { width: 100%; height: 100%; object-fit: cover; opacity: .22; }
+.veil { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(243,240,232,.97) 0%, rgba(243,240,232,.9) 55%, rgba(243,240,232,.55) 100%); }
+.card { background: rgba(255,255,255,.92); border-radius: 16px; padding: 26px 30px; }
+.case { display: grid; grid-template-columns: 250px 1fr; border-top: 2px solid var(--forest); }
+.case > div { padding: 14px 0; border-bottom: 1px solid var(--rule); font-size: 21px; line-height: 1.42; }
+.case .k { font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 18px; color: var(--forest2); padding-top: 17px; padding-right: 18px; }
+.case b { color: var(--forest); }
+.num { font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: var(--copper); line-height: .95; }
+table.t { border-collapse: collapse; width: 100%; }
+table.t th { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 19px; text-align: left; color: #F3F0E8; background: var(--forest); padding: 12px 16px; }
+table.t td { font-size: 19px; line-height: 1.35; padding: 11px 16px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+table.t tr:nth-child(even) td { background: rgba(220,228,218,.45); }
+.pill { display: inline-block; font-family: 'IBM Plex Mono', monospace; font-size: 16px; padding: 3px 10px; border-radius: 6px; background: var(--sage); color: var(--forest); margin: 2px 6px 2px 0; }
+.note { font-size: 17px; color: var(--muted); line-height: 1.4; }
+.bar { height: 26px; border-radius: 4px; background: var(--forest2); }
+.bar.hi { background: var(--copper); }
+.nw { white-space: nowrap; }
+.dark .case { border-top-color: #CFE0D6; }
+.dark .case > div { border-bottom-color: rgba(207,224,214,.3); }
+.dark .case .k { color: #A8CBB9; }
+
+@media screen {
+  html, body { background: #2B332F; }
+  .topbar { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    padding: 12px 20px; background: #0F3A2C; color: #F3F0E8; font-family: 'Manrope', sans-serif; font-size: 15px; }
+  .topbar a { color: #0F3A2C; background: #E39A63; padding: 8px 16px; border-radius: 8px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+  .wrap { display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 20px 0 40px; }
+  .slide { box-shadow: 0 4px 24px rgba(0,0,0,.35); }
+}
+@media print { .topbar { display: none; } }
+</style></head><body><div class="topbar"><span>Portofolio Strategic Communications &amp; Partnership  |  Les' Aullian Achmad Argito  |  20 slide</span><a href="files/Portofolio-Les-Aullian-Achmad-Argito-Partnership.pdf" download>Unduh PDF</a></div><div class="wrap"><section class="slide">
+<svg class="abs" style="left:0px;top:0px;opacity:0.5" width="1180" height="1080" viewBox="0 0 1180 1080"><path d="M96 812 H560 V880 H1120" fill="none" stroke="var(--forest2)" stroke-width="3" stroke-linejoin="round"/><circle cx="1120" cy="880" r="14" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="1120" cy="880" r="7" fill="var(--forest2)"/><circle cx="560" cy="812" r="10" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="560" cy="812" r="3" fill="var(--forest2)"/></svg>
+<svg class="abs" style="left:0px;top:0px;opacity:0.35" width="1200" height="300" viewBox="0 0 1200 300"><path d="M96 175 H380 V150 H1180" fill="none" stroke="var(--forest2)" stroke-width="3" stroke-linejoin="round"/><circle cx="1180" cy="150" r="12" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="1180" cy="150" r="5" fill="var(--forest2)"/></svg>
+<div class="abs" style="left:96px;top:96px"><span class="tag">Portofolio kasus  |  Desember 2026</span></div>
+<h1 class="abs" style="left:96px;top:220px;width:1040px;font-size:100px;line-height:.98">Kemitraan yang selesai sampai laporan.</h1>
+<p class="abs" style="left:96px;top:580px;width:960px;font-size:28px;line-height:1.4">Portofolio untuk posisi <b>Strategic Communications &amp; Partnership (Corporate &amp; Government)</b>, EwasteRJ. Berisi 5 kasus nyata, dokumentasi lapangan, dan contoh kerja kemitraan <span class="nw">e-waste</span>.</p>
+<div class="abs" style="left:96px;top:930px">
+  <div class="disp" style="font-size:34px;font-weight:700;color:var(--forest)">Les' Aullian Achmad Argito</div>
+  <div style="font-size:21px;color:var(--muted);margin-top:6px">S.T.P. Teknik Pertanian UGM 2026  |  Jakarta Selatan  |  lesargito@gmail.com</div>
+</div>
+<div class="ph" style="left:1190px;top:0px;width:730px;height:640px"><img src="img/wri-speak.jpg" style="object-position:45% 30%"><div class="cap">Presentasi di final ICUC 2025, WRI Indonesia, Jakarta</div></div>
+<div class="ph" style="left:1190px;top:660px;width:360px;height:420px"><img src="img/eco-gate.jpg" style="object-position:center"><div class="cap">Lokasi EcoMaggot Village, Sleman</div></div>
+<div class="ph" style="left:1570px;top:660px;width:350px;height:420px"><img src="img/kkn-soil.jpg" style="object-position:60% 50%"><div class="cap">Bersama petani, KKN-PPM Malang</div></div>
+</section><section class="slide">
+<svg class="abs" style="left:0px;top:0px;opacity:0.35" width="1920" height="200" viewBox="0 0 1920 200"><path d="M96 60 H1500 V120 H1824" fill="none" stroke="var(--forest2)" stroke-width="3" stroke-linejoin="round"/><circle cx="1824" cy="120" r="12" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="1824" cy="120" r="5" fill="var(--forest2)"/></svg>
+<h1 class="abs" style="left:96px;top:110px;width:1180px">Saya sudah menjalankan kemitraan dari peluang, proposal, pelaksanaan, sampai laporan.</h1>
+<p class="abs" style="left:96px;top:420px;width:780px;font-size:27px">Lulusan Teknik Pertanian UGM (IPK 3,44) yang bekerja di antara pemberi dana, pemerintah desa, dan kelompok warga. Kini CEE Intern di PT SMART Tbk, mengelola data mitra binaan perusahaan. Latar perangkat keras membuat saya paham isi perangkat yang menjadi <span class="nw">e-waste</span>.</p>
+<div class="abs" style="left:96px;top:800px;width:780px">
+  <span class="pill">Kemitraan korporat</span><span class="pill">Pemerintah desa</span><span class="pill">Proposal dan pitch</span>
+  <span class="pill">Implementasi program</span><span class="pill">Pelaporan</span><span class="pill">Elektronika</span>
+</div>
+<div class="abs card" style="left:940px;top:420px;width:560px;height:520px;background:var(--forest);color:#F3F0E8;padding:36px 40px">
+  <div class="num" style="font-size:128px;color:#E39A63;white-space:nowrap">Rp100<span style="font-size:64px"> jt</span></div>
+  <p style="margin-top:26px;font-size:25px">hibah korporat PLN SustainAction yang saya jalankan sebagai Ketua Program selama 7 bulan, bersama 3 mitra lokal, sampai serah terima.</p>
+</div>
+<div class="abs" style="left:1540px;top:420px;width:290px">
+  <div class="num" style="font-size:110px">160</div>
+  <p style="font-size:22px;margin-top:8px">warga penerima bantuan beras diverifikasi bersama pemerintah desa dalam 1 sesi</p>
+  <div class="num" style="font-size:110px;margin-top:40px">6</div>
+  <p style="font-size:22px;margin-top:8px">proposal dan rencana usaha yang didanai, menang, atau lolos seleksi</p>
+</div>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">02 / 20<i></i></span></div>
+</section><section class="slide">
+<svg class="abs" style="left:1500px;top:0px;opacity:0.4" width="420" height="400" viewBox="0 0 420 400"><path d="M420 70 H260 V230 H120" fill="none" stroke="var(--forest2)" stroke-width="3" stroke-linejoin="round"/><circle cx="120" cy="230" r="12" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="120" cy="230" r="5" fill="var(--forest2)"/></svg>
+<h1 class="abs" style="left:96px;top:96px;width:1300px">Setiap tugas di lowongan ini sudah punya bukti kasus.</h1>
+<div class="abs" style="left:96px;top:290px;width:1728px">
+<table class="t"><tr><th style="width:470px;font-size:22px;padding:16px 18px">Tugas dan syarat posisi</th><th>Bukti yang sudah saya kerjakan</th><th style="width:250px">Lihat kasus</th></tr><tr><td style="font-size:23px;padding:20px 18px"><b>Identifikasi peluang dan kebutuhan mitra</b></td><td style="font-size:23px;padding:20px 18px">Survei 5 desa bersama perangkat desa; 8 asumsi diuji lewat wawancara petani, 4 gugur</td><td class="mono" style="font-size:19px;color:var(--forest2);padding:22px 18px">C-01, C-02</td></tr><tr><td style="font-size:23px;padding:20px 18px"><b>Membangun relasi korporat, pemerintah, institusi</b></td><td style="font-size:23px;padding:20px 18px">PLN (BUMN) sebagai pemberi dana; pemerintah kalurahan dan desa; WRI Indonesia; PT SMART Tbk; Petrokimia</td><td class="mono" style="font-size:19px;color:var(--forest2);padding:22px 18px">C-01, C-02, C-05</td></tr><tr><td style="font-size:23px;padding:20px 18px"><b>Proposal, presentasi, dan negosiasi</b></td><td style="font-size:23px;padding:20px 18px">6 proposal didanai, menang, atau lolos; presentasi di depan juri WRI dan forum ilmiah</td><td class="mono" style="font-size:19px;color:var(--forest2);padding:22px 18px">C-03, C-04</td></tr><tr><td style="font-size:23px;padding:20px 18px"><b>Outreach, perjanjian, implementasi, pelaporan</b></td><td style="font-size:23px;padding:20px 18px">Peran 3 mitra disepakati di awal; fasilitas selesai 7 bulan; logbook 390 jam; RAB 153 butir</td><td class="mono" style="font-size:19px;color:var(--forest2);padding:22px 18px">C-01, C-02</td></tr><tr><td style="font-size:23px;padding:20px 18px"><b>Nilai tambah: hasil kemitraan</b></td><td style="font-size:23px;padding:20px 18px">Hibah Rp100 juta, hibah Belmawa Rp7,5 juta, tawaran investasi juri ROOTS SDGs</td><td class="mono" style="font-size:19px;color:var(--forest2);padding:22px 18px">C-01, C-03</td></tr><tr><td style="font-size:23px;padding:20px 18px"><b>Nilai tambah: pengetahuan <span class="nw">e-waste</span></b></td><td style="font-size:23px;padding:20px 18px">Merakit perangkat ESP32 dan AD5933, kelas desain PCB 32 jam, peta regulasi B3 dan BMN</td><td class="mono" style="font-size:19px;color:var(--forest2);padding:22px 18px">Bekal, Contoh kerja</td></tr></table>
+</div>
+<p class="abs note" style="left:96px;top:975px;width:1700px">C-01 EcoMaggot Village x PLN  |  C-02 Pemerintah desa (KKN-PPM, PPK Ormawa)  |  C-03 Proposal dan pitch  |  C-04 Presentasi dan kebijakan  |  C-05 Korporat dan institusi</p>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">03 / 20<i></i></span></div>
+</section><section class="slide">
+<svg class="abs" style="left:0px;top:0px;opacity:0.35" width="1100" height="130" viewBox="0 0 1100 130"><path d="M96 60 H900 V100 H1080" fill="none" stroke="var(--forest2)" stroke-width="3" stroke-linejoin="round"/><circle cx="1080" cy="100" r="10" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="1080" cy="100" r="3" fill="var(--forest2)"/></svg>
+<div class="abs" style="left:96px;top:100px"><span class="tag">C-01  |  Mitra korporat BUMN dan desa</span></div>
+<h1 class="abs" style="left:96px;top:160px;width:1060px;font-size:56px">PLN mendanai Rp100 juta karena masalah desa saya ubah menjadi program yang bisa dipantau.</h1>
+<div class="abs case" style="left:96px;top:390px;width:1060px">
+  <div class="k">Situasi</div><div>Salak afkir di Wonokerto, Turi, Sleman terbuang, sementara petani salak dan pembudidaya ikan butuh pakan dan pupuk yang murah.</div>
+  <div class="k">Kebutuhan mitra</div><div><b>PLN:</b> program Desa Berkelanjutan dengan sasaran terukur. <b>Desa:</b> usaha yang dijalankan warga sendiri.</div>
+  <div class="k">Pendekatan</div><div>Proposal pengolahan salak afkir menjadi maggot, pakan ikan, dan pupuk; peran pemerintah kalurahan, KWT Gambang Lestari (mitra lahan), dan Kelompok Tani Kembang Mulyo disepakati sejak awal.</div>
+  <div class="k">Implementasi</div><div>Nov 2025 sampai Mei 2026: survei, pelatihan, kandang lalat dan greenhouse 3 x 12 m, serah terima.</div>
+  <div class="k">Pelaporan</div><div>Target <span class="cu"><b style="color:var(--copper)">75</b></span> penerima manfaat dan <b style="color:var(--copper)">5 ton</b> salak afkir per tahun; RAB 153 butir (Rp100.970.000, disusun wakil ketua) diselaraskan dengan tahapan.</div>
+</div>
+<div class="ph" style="left:1230px;top:100px;width:594px;height:520px"><img src="img/eco-hall.jpg" style="object-position:50% 60%"><div class="cap">Kandang lalat dan greenhouse program</div></div>
+<div class="abs card" style="left:1230px;top:650px;width:594px;background:var(--forest);color:#F3F0E8">
+  <div style="display:flex;gap:36px;align-items:flex-end">
+    <div><div class="num" style="font-size:72px;color:#E39A63">1 dari 3</div><div style="font-size:18px">pemenang kategori Desa Berkelanjutan</div></div>
+    <div><div class="num" style="font-size:72px;color:#E39A63">2.000+</div><div style="font-size:18px">peserta PLN SustainAction 2025</div></div>
+  </div>
+  <p style="font-size:19px;margin-top:16px;color:#CFE0D6">Peran: Ketua Program, tim 6 orang. Juara 3 nasional, final 20 Okt 2025.</p>
+</div>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">C-01  |  04 / 20<i></i></span></div>
+</section><section class="slide">
+<h1 class="abs" style="left:96px;top:84px;width:1100px;font-size:54px">Dokumentasi lapangan: fasilitas dibangun bersama warga dalam 7 bulan.</h1>
+<div class="ph" style="left:96px;top:250px;width:760px;height:470px"><img src="img/eco-fields.jpg" style="object-position:center"><div class="cap">Lahan desa di Wonokerto, Turi, Sleman</div></div>
+<div class="ph" style="left:876px;top:250px;width:420px;height:470px"><img src="img/eco-hall-in.jpg" style="object-position:center"><div class="cap">Rak budidaya di dalam greenhouse</div></div>
+<div class="ph" style="left:1316px;top:250px;width:250px;height:470px"><img src="img/eco-racks.jpg" style="object-position:50% 40%"><div class="cap">Rak bertingkat</div></div>
+<div class="ph" style="left:1586px;top:250px;width:238px;height:230px"><img src="img/eco-larvae.jpg" style="object-position:center"><div class="cap">Larva pada salak</div></div>
+<div class="ph" style="left:1586px;top:490px;width:238px;height:230px"><img src="img/eco-sieve.jpg" style="object-position:center"><div class="cap">Pemilahan</div></div>
+<div class="ph" style="left:96px;top:740px;width:300px;height:250px"><img src="img/eco-biopond.jpg" style="object-position:center"><div class="cap">Media budidaya</div></div>
+<div class="ph" style="left:416px;top:740px;width:300px;height:250px"><img src="img/eco-harvest.jpg" style="object-position:center"><div class="cap">Hasil panen larva</div></div>
+<div class="ph" style="left:736px;top:740px;width:380px;height:250px"><img src="img/eco-ponds.jpg" style="object-position:center"><div class="cap">Kolam warga</div></div>
+<div class="ph" style="left:1136px;top:740px;width:300px;height:250px"><img src="img/eco-fishpond.jpg" style="object-position:center"><div class="cap">Pembudidaya ikan</div></div>
+<div class="abs" style="left:1456px;top:740px;width:368px;height:250px;border-left:3px solid var(--copper);padding-left:22px">
+  <div class="mono" style="font-size:17px;color:var(--forest2)">Linimasa</div>
+  <p style="font-size:19px;line-height:1.5;margin-top:6px"><b>20 Okt 2025</b> final dan pengumuman<br><b>Nov 2025</b> mulai pembangunan<br><b>Nov 2025 - Mei 2026</b> survei, pelatihan, pembangunan<br><b>Mei 2026</b> serah terima ke warga</p>
+</div>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">C-01  |  05 / 20<i></i></span></div>
+</section><section class="slide">
+<svg class="abs" style="left:1100px;top:0px;opacity:0.35" width="820" height="160" viewBox="0 0 820 160"><path d="M0 60 H520 V120 H820" fill="none" stroke="var(--forest2)" stroke-width="3" stroke-linejoin="round"/><circle cx="520" cy="60" r="10" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="520" cy="60" r="3" fill="var(--forest2)"/></svg>
+<div class="abs" style="left:96px;top:100px"><span class="tag">C-02  |  Pemerintah desa dan kelompok warga</span></div>
+<h1 class="abs" style="left:96px;top:160px;width:1100px;font-size:56px">Pemerintah desa mau terlibat karena data dan serah terima saya jalankan dengan rapi.</h1>
+<div class="ph" style="left:1300px;top:100px;width:524px;height:400px"><img src="img/kkn-soil.jpg" style="object-position:60% 50%"><div class="cap">Memasang sensor kelembapan tanah bersama petani</div></div>
+<div class="ph" style="left:1300px;top:520px;width:254px;height:300px"><img src="img/kkn-pendopo.jpg" style="object-position:center"><div class="cap">Pelatihan di pendopo</div></div>
+<div class="ph" style="left:1570px;top:520px;width:254px;height:300px"><img src="img/kkn-farmer.jpg" style="object-position:70% 50%"><div class="cap">Mitra kelompok tani</div></div>
+<div class="abs case" style="left:96px;top:390px;width:1130px">
+  <div class="k">Situasi</div><div>KKN-PPM UGM 2025 di Desa Tegalweru dan Kucur, Kab. Malang; 15 mahasiswa dari 14 program studi. Sebelumnya, PPK Ormawa 2024: survei 5 desa bersama perangkat desa sebelum memilih Wonokerto.</div>
+  <div class="k">Kebutuhan mitra</div><div><b>Pemerintah desa:</b> data penerima bantuan beras yang mutakhir. <b>Kelompok tani:</b> alat yang bisa dirawat sendiri.</div>
+  <div class="k">Pendekatan</div><div>Cek KTP dan KK, konfirmasi data usang ke RT/RW, cocokkan daftar manual dengan data digital; penyuluhan 4 tahap 20 jam; 3 pelatihan alat 18 jam.</div>
+  <div class="k">Hasil</div><div><b style="color:var(--copper)">160</b> warga diverifikasi dalam 1 sesi 4 jam di Balai Desa; alat diserahkan di hadapan pemerintah desa.</div>
+  <div class="k">Pelaporan</div><div><b style="color:var(--copper)">43</b> dari 79 kegiatan sebagai penanggung jawab; logbook 80 entri, <b style="color:var(--copper)">390</b> jam (minimal 288 jam).</div>
+</div>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">C-02  |  06 / 20<i></i></span></div>
+</section><section class="slide">
+<h1 class="abs" style="left:96px;top:84px;width:1300px;font-size:54px">Dokumentasi: pelatihan dan serah terima di lahan, bukan hanya di ruang rapat.</h1>
+<div class="ph" style="left:96px;top:250px;width:640px;height:480px"><img src="img/kkn-team.jpg" style="object-position:50% 40%"><div class="cap">Tim bersama petani di kebun</div></div>
+<div class="ph" style="left:756px;top:250px;width:320px;height:480px"><img src="img/kkn-demo.jpg" style="object-position:50% 40%"><div class="cap">Peragaan alat kepada warga</div></div>
+<div class="ph" style="left:1096px;top:250px;width:320px;height:480px"><img src="img/kkn-grove.jpg" style="object-position:50% 35%"><div class="cap">Perangkap hama di kebun jeruk</div></div>
+<div class="ph" style="left:1436px;top:250px;width:388px;height:480px"><img src="img/kkn-ultra.jpg" style="object-position:50% 30%"><div class="cap">Uji pengusir hama bertenaga surya</div></div>
+<div class="ph" style="left:96px;top:750px;width:300px;height:240px"><img src="img/kkn-pupuk.jpg" style="object-position:50% 40%"><div class="cap">Produk pupuk organik warga</div></div>
+<div class="ph" style="left:416px;top:750px;width:330px;height:240px"><img src="img/kkn-pump.jpg" style="object-position:center"><div class="cap">Alat bantuan untuk desa</div></div>
+<div class="ph" style="left:766px;top:750px;width:330px;height:240px"><img src="img/kkn-farmer.jpg" style="object-position:70% 40%"><div class="cap">Petani mitra</div></div>
+<div class="abs" style="left:1136px;top:750px;width:688px;height:240px;border-left:3px solid var(--copper);padding-left:24px">
+  <p style="font-size:22px"><b>Yang saya pelajari:</b> mitra pemerintah menilai dari kerapian data dan ketepatan serah terima. Kelompok warga menilai dari apakah alat masih dipakai setelah tim pulang. Keduanya saya catat dalam logbook harian.</p>
+</div>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">C-02  |  07 / 20<i></i></span></div>
+</section><section class="slide">
+<div class="abs" style="left:96px;top:100px"><span class="tag">C-03  |  Proposal dan pitch</span></div>
+<div class="abs num" style="left:96px;top:180px;font-size:300px">6</div>
+<h1 class="abs" style="left:330px;top:200px;width:1000px;font-size:54px">proposal yang saya pimpin meyakinkan pemberi dana dan juri.</h1>
+<svg class="abs" style="left:330px;top:340px;opacity:0.45" width="1000" height="40" viewBox="0 0 1000 40"><path d="M0 20 H980" fill="none" stroke="var(--forest2)" stroke-width="3" stroke-linejoin="round"/><circle cx="980" cy="20" r="10" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="980" cy="20" r="3" fill="var(--forest2)"/></svg>
+<div class="abs" style="left:96px;top:430px;width:1240px">
+<table class="t"><tr><th>Usulan</th><th>Pemberi dana atau penilai</th><th>Hasil</th><th style="width:200px">Peran</th></tr><tr><td><b>EcoMaggot Village</b></td><td>PLN SustainAction 2025 (BUMN)</td><td style="color:var(--copper);font-weight:700">Hibah Rp100 juta, Juara 3 dari 2.000+</td><td>Ketua Program</td></tr><tr><td><b>PKM-RE Pupuk Hayati Mikroalga</b></td><td>Belmawa (pemerintah)</td><td style="color:var(--copper);font-weight:700">Hibah Rp7,5 juta, 1 dari 1.590 judul didanai</td><td>Ketua Tim</td></tr><tr><td><b>RainPurify</b></td><td>ROOTS SDGs Competition 2025</td><td style="color:var(--copper);font-weight:700">Grand Winner dan tawaran investasi juri</td><td>Team Leader</td></tr><tr><td><b>CircuLarva</b></td><td>BA-SE 2026, Thailand</td><td style="color:var(--copper);font-weight:700">1st Winner tingkat internasional</td><td>Ketua Tim</td></tr><tr><td><b>GRIT Pangan Aman</b></td><td>The GRIT Project 2026</td><td style="color:var(--copper);font-weight:700">Juara 1 nasional, hadiah Rp3 juta</td><td>Penggagas, penyaji final</td></tr><tr><td><b>CircuLarva</b></td><td>Skill Our Future 2026 (UNDP, IsDB, Microsoft)</td><td style="color:var(--copper);font-weight:700">Terpilih bootcamp 200 usaha</td><td>Ketua Tim</td></tr></table>
+</div>
+<div class="ph" style="left:1380px;top:120px;width:444px;height:330px"><img src="img/award-a.jpg" style="object-position:center"><div class="cap">Penganugerahan kompetisi bersama tim, Nov 2025</div></div>
+<div class="ph" style="left:1380px;top:470px;width:444px;height:250px"><img src="img/grit-stage.jpg" style="object-position:center"><div class="cap">Final The GRIT Project 2026</div></div>
+<div class="abs" style="left:1380px;top:750px;width:444px">
+  <p style="font-size:20px"><b>Pola yang sama di setiap proposal:</b> masalah mitra, sasaran terukur, rincian biaya, dan cara melaporkan. Pola ini yang akan saya pakai untuk proposal <span class="nw">e-waste</span>.</p>
+</div>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">C-03  |  08 / 20<i></i></span></div>
+</section><section class="slide">
+<div class="ph" style="left:0px;top:0px;width:900px;height:1080px"><img src="img/wri-speak.jpg" style="object-position:40% 30%"></div>
+<div class="abs" style="left:0;top:0;width:900px;height:1080px;background:linear-gradient(0deg, rgba(15,58,44,.88) 0%, rgba(15,58,44,0) 45%)"></div>
+<p class="abs" style="left:60px;top:900px;width:780px;color:#F3F0E8;font-size:21px"><b>Final Indonesia Climate Urban Challenge 2025</b>, WRI Indonesia, Novotel Cikini, Jakarta. Inkubasi dan penjurian 25-28 Nov 2025.</p>
+<div class="abs" style="left:980px;top:100px"><span class="tag">C-04  |  Presentasi dan kebijakan</span></div>
+<h1 class="abs" style="left:980px;top:165px;width:860px;font-size:52px">Saya terbiasa menjelaskan data kepada juri, lembaga riset, dan pembuat kebijakan.</h1>
+<div class="abs" style="left:980px;top:420px;width:844px">
+  <div class="case" style="grid-template-columns:200px 1fr">
+    <div class="k">WRI Indonesia</div><div>1 dari 6 tim finalis (17 mahasiswa); menyajikan model emisi Scope 1 dan 2 armada bus (tim SolarMove).</div>
+    <div class="k">LETS Academy</div><div>1 dari 30 awardee Green Neighbour Indonesia; penulis bersama policy brief PLTS atap 14 halaman.</div>
+    <div class="k">Forum ilmiah</div><div>Penyaji di AESAP 2026 (IPB, internasional) dan Seminar Nasional Agrotropikal 2026.</div>
+    <div class="k">TEKNOFEST</div><div>Ketua tim finalis TRNC 2025; skor presentasi daring 83 (ambang 81).</div>
+  </div>
+</div>
+<div class="ph" style="left:980px;top:830px;width:410px;height:170px"><img src="img/wri-2.jpg" style="object-position:50% 45%"><div class="cap">Peserta ICUC 2025, WRI Indonesia</div></div>
+<div class="ph" style="left:1410px;top:830px;width:414px;height:170px"><img src="img/bhr-lab.jpg" style="object-position:50% 45%"><div class="cap">B+HR Youth Action Lab, UNDP x Narasi</div></div>
+<div class="foot" style="left:980px"><span>Les' Aullian Achmad Argito</span><span class="pg">C-04  |  09 / 20<i></i></span></div>
+</section><section class="slide">
+<svg class="abs" style="left:0px;top:960px;opacity:0.3" width="1920" height="60" viewBox="0 0 1920 60"><path d="M96 20 H1300" fill="none" stroke="var(--forest2)" stroke-width="3" stroke-linejoin="round"/><circle cx="1300" cy="20" r="9" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="1300" cy="20" r="2" fill="var(--forest2)"/></svg>
+<div class="abs" style="left:96px;top:100px"><span class="tag">C-05  |  Korporat dan institusi</span></div>
+<h1 class="abs" style="left:96px;top:160px;width:1350px;font-size:56px">Dari dalam perusahaan, saya melihat apa yang dibutuhkan tim CSR dari mitranya: data rapi dan laporan tepat waktu.</h1>
+<div class="abs card" style="left:96px;top:390px;width:820px;height:520px">
+  <h2>CEE Intern, PT SMART Tbk (Sinar Mas Agribusiness and Food)</h2>
+  <p class="mono" style="font-size:17px;color:var(--forest2);margin-top:8px">Des 2026 - sekarang  |  Jakarta Pusat</p>
+  <div style="display:flex;gap:40px;margin-top:22px">
+    <div><div class="num" style="font-size:80px">~150</div><div style="font-size:18px">UMKM binaan dirapikan</div></div>
+    <div><div class="num" style="font-size:80px">3</div><div style="font-size:18px">wilayah: Surabaya, Dumai, Jakarta</div></div>
+  </div>
+  <p style="font-size:21px;margin-top:22px">Menyatukan rekap tiap wilayah, menyusun dasbor Excel dan Power BI untuk laporan bulanan, ikut kunjungan lapangan ke kilang Marunda.</p>
+  <p style="font-size:21px;margin-top:12px"><b>Untuk EwasteRJ:</b> laporan <span class="nw">e-waste</span> yang saya siapkan akan langsung dapat dipakai tim CSR atau ESG mitra.</p>
+</div>
+<div class="abs card" style="left:946px;top:390px;width:520px;height:520px">
+  <h2>UGM x PT Petrokimia Gresik</h2>
+  <p class="mono" style="font-size:17px;color:var(--forest2);margin-top:8px">Jun 2024 - Feb 2025  |  Gresik</p>
+  <p style="font-size:21px;margin-top:18px">Asisten ke-2 tim pemantauan smart farm (SK Dekan), lalu kerja praktik di Departemen Riset, nilai A.</p>
+  <div class="num" style="font-size:80px;margin-top:20px">8/8</div><div style="font-size:18px">uji fungsi sistem persemaian lolos, dilaporkan ke pembimbing perusahaan</div>
+</div>
+<div class="ph" style="left:1496px;top:390px;width:328px;height:250px"><img src="img/lab-team.jpg" style="object-position:center"><div class="cap">Tim riset kampus</div></div>
+<div class="ph" style="left:1496px;top:660px;width:328px;height:250px"><img src="img/meet-room.jpg" style="object-position:center"><div class="cap">Rapat tim proyek</div></div>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">C-05  |  10 / 20<i></i></span></div>
+</section><section class="slide dark">
+<svg class="abs" style="left:0px;top:0px;opacity:0.6" width="1920" height="1080" viewBox="0 0 1920 1080"><path d="M1824 110 H1612 V300" fill="none" stroke="#7FA796" stroke-width="3" stroke-linejoin="round"/><circle cx="1612" cy="300" r="12" fill="none" stroke="#7FA796" stroke-width="3"/><circle cx="1612" cy="300" r="5" fill="#7FA796"/><circle cx="1824" cy="110" r="10" fill="none" stroke="#7FA796" stroke-width="3"/><circle cx="1824" cy="110" r="3" fill="#7FA796"/></svg>
+<h1 class="abs" style="left:96px;top:96px;width:1150px;font-size:58px">Saya paham isi perangkat yang menjadi <span class="nw">e-waste</span>, karena pernah merakit dan merancangnya.</h1>
+<div class="abs" style="left:96px;top:330px;width:760px">
+  <div class="case" style="grid-template-columns:230px 1fr;border-top-color:#CFE0D6"><div class="k">Papan sirkuit (PCB)</div><div>logam bernilai dan solder bertimbal; perlu dibongkar oleh pengolah berizin</div><div class="k">Baterai litium</div><div>risiko terbakar saat dihancurkan atau dibuang bersama sampah biasa</div><div class="k">Layar dan lampu</div><div>bahan berbahaya pada panel dan lampu lama</div><div class="k">Kabel dan casing</div><div>tembaga dan plastik yang dapat didaur ulang bila dipilah</div><div class="k">Media penyimpan</div><div>data perusahaan atau instansi; butuh pemusnahan data dan berita acara</div></div>
+  <p class="note" style="color:#A9BDB3;margin-top:14px">Gambaran umum komponen perangkat elektronik, disusun untuk percakapan dengan mitra.</p>
+</div>
+<div class="abs" style="left:930px;top:330px;width:420px">
+  <h2>Bekal teknis</h2>
+  <p style="font-size:21px;margin-top:12px">Merakit perangkat ESP32 dan AD5933 untuk riset; menuntaskan kelas desain PCB dan boks EasyEDA Pro, 32 jam pelajaran, termasuk BOM; ikut membangun unit penyimpanan cabai berozon bersama tim mata kuliah.</p>
+  <h2 style="margin-top:30px">Peta regulasi</h2>
+  <p style="font-size:20px;margin-top:12px"><b>PP No. 22 Tahun 2021</b> dan <b>Permen LHK No. 6 Tahun 2021</b>: limbah B3 dan tata cara pengelolaannya.<br><b>PMK No. 83/PMK.06/2016</b>: pemusnahan dan penghapusan barang milik negara.</p>
+</div>
+<div class="ph" style="left:1400px;top:330px;width:424px;height:300px"><img src="img/lab-osc.jpg" style="object-position:center"><div class="cap">Pengukuran di laboratorium</div></div>
+<div class="ph" style="left:1400px;top:650px;width:424px;height:300px"><img src="img/ozone-unit.jpg" style="object-position:50% 55%"><div class="cap">Unit penyimpanan berozon buatan tim</div></div>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">11 / 20<i></i></span></div>
+</section><section class="slide">
+<h1 class="abs" style="left:96px;top:96px;width:1300px">Lima langkah yang saya bawa ke setiap kemitraan.</h1>
+<p class="abs" style="left:96px;top:250px;width:1100px;font-size:24px" >Diturunkan dari kasus C-01 sampai C-05. Urutan ini juga dipakai pada contoh kerja untuk EwasteRJ di slide berikutnya.</p>
+<svg class="abs" style="left:0px;top:380px;opacity:0.9" width="1920" height="60" viewBox="0 0 1920 60"><path d="M110 30 H1820" fill="none" stroke="var(--copper)" stroke-width="3" stroke-linejoin="round"/><circle cx="110" cy="30" r="14" fill="none" stroke="var(--copper)" stroke-width="3"/><circle cx="110" cy="30" r="7" fill="var(--copper)"/><circle cx="460" cy="30" r="14" fill="none" stroke="var(--copper)" stroke-width="3"/><circle cx="460" cy="30" r="7" fill="var(--copper)"/><circle cx="810" cy="30" r="14" fill="none" stroke="var(--copper)" stroke-width="3"/><circle cx="810" cy="30" r="7" fill="var(--copper)"/><circle cx="1160" cy="30" r="14" fill="none" stroke="var(--copper)" stroke-width="3"/><circle cx="1160" cy="30" r="7" fill="var(--copper)"/><circle cx="1510" cy="30" r="14" fill="none" stroke="var(--copper)" stroke-width="3"/><circle cx="1510" cy="30" r="7" fill="var(--copper)"/></svg>
+<div class="abs" style="left:96px;top:470px;width:320px"><div class="disp" style="font-size:36px;font-weight:700;color:var(--forest)">Dengar</div><p style="font-size:21px;margin-top:14px">8 asumsi program diuji lewat observasi 3 hari dan wawancara petani; 4 gugur, usulan diubah.</p><div class="mono" style="font-size:16px;color:var(--forest2);margin-top:14px">Bukti: YIG 2026</div></div><div class="abs" style="left:446px;top:470px;width:320px"><div class="disp" style="font-size:36px;font-weight:700;color:var(--forest)">Petakan</div><p style="font-size:21px;margin-top:14px">5 desa disurvei bersama perangkat desa sebelum memilih lokasi program.</p><div class="mono" style="font-size:16px;color:var(--forest2);margin-top:14px">Bukti: PPK Ormawa 2024</div></div><div class="abs" style="left:796px;top:470px;width:320px"><div class="disp" style="font-size:36px;font-weight:700;color:var(--forest)">Usulkan</div><p style="font-size:21px;margin-top:14px">Proposal dengan masalah mitra, sasaran, biaya, dan cara lapor; 6 didanai, menang, atau lolos.</p><div class="mono" style="font-size:16px;color:var(--forest2);margin-top:14px">Bukti: C-03</div></div><div class="abs" style="left:1146px;top:470px;width:320px"><div class="disp" style="font-size:36px;font-weight:700;color:var(--forest)">Sepakati dan jalankan</div><p style="font-size:21px;margin-top:14px">Peran 3 mitra disepakati di awal; fasilitas selesai dalam 7 bulan.</p><div class="mono" style="font-size:16px;color:var(--forest2);margin-top:14px">Bukti: C-01</div></div><div class="abs" style="left:1496px;top:470px;width:320px"><div class="disp" style="font-size:36px;font-weight:700;color:var(--forest)">Laporkan</div><p style="font-size:21px;margin-top:14px">Logbook 390 jam, RAB 153 butir, laporan akhir untuk pemberi dana.</p><div class="mono" style="font-size:16px;color:var(--forest2);margin-top:14px">Bukti: C-01, C-02</div></div>
+<div class="ph" style="left:96px;top:780px;width:560px;height:200px"><img src="img/team-mm.jpg" style="object-position:50% 60%"><div class="cap">Tim lintas program studi</div></div>
+<div class="ph" style="left:676px;top:780px;width:560px;height:200px"><img src="img/meet-room2.jpg" style="object-position:50% 50%"><div class="cap">Diskusi tim dan pembimbing</div></div>
+<div class="ph" style="left:1256px;top:780px;width:568px;height:200px"><img src="img/plant-factory.jpg" style="object-position:50% 40%"><div class="cap">Tim riset PKM-RE di plant factory</div></div>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">12 / 20<i></i></span></div>
+</section><section class="slide dark">
+<div class="bg"><img src="img/eco-racks.jpg" style="opacity:.16"></div>
+<svg class="abs" style="left:0px;top:0px;opacity:0.8" width="1920" height="1080" viewBox="0 0 1920 1080"><path d="M96 660 H760 V700 H1320 V620 H1824" fill="none" stroke="#E39A63" stroke-width="3" stroke-linejoin="round"/><circle cx="760" cy="660" r="14" fill="none" stroke="#E39A63" stroke-width="3"/><circle cx="760" cy="660" r="7" fill="#E39A63"/><circle cx="1320" cy="700" r="14" fill="none" stroke="#E39A63" stroke-width="3"/><circle cx="1320" cy="700" r="7" fill="#E39A63"/><circle cx="1824" cy="620" r="14" fill="none" stroke="#E39A63" stroke-width="3"/><circle cx="1824" cy="620" r="7" fill="#E39A63"/></svg>
+<h1 class="abs" style="left:96px;top:250px;width:1400px;font-size:96px">Contoh kerja: kemitraan <span class="nw">e-waste</span> untuk korporat dan pemerintah.</h1>
+<p class="abs" style="left:96px;top:760px;width:1100px;font-size:24px;color:#CFE0D6">Proyek mandiri yang saya susun untuk lamaran ini. Calon mitra fiktif dan angka ilustrasi. Konteks EwasteRJ diambil dari pemberitaan publik 2026. Bukan materi resmi EwasteRJ.</p>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">Contoh kerja  |  13 / 20<i></i></span></div>
+</section><section class="slide">
+<div class="abs" style="left:96px;top:96px"><span class="tag">Contoh kerja 1/6  |  Konteks</span></div>
+<h1 class="abs" style="left:96px;top:160px;width:1350px;font-size:56px">EwasteRJ sudah membuktikan model di tiga segmen. Peluangnya: paket kerja sama yang bisa diulang.</h1>
+<div class="abs case" style="left:96px;top:380px;width:1050px;grid-template-columns:200px 1fr"><div class="k" style="font-size:19px">Jun 2026</div><div>Acer Indonesia x EwasteRJ, program Sayang Bumi: 50 SMA di Jabodetabek menjadi titik kumpul, target 5 ton.<br><span class="pill" style="margin-top:6px">Korporat + sekolah</span></div><div class="k" style="font-size:19px">Agu - Nov 2026</div><div>Lintasarta, #AksiCintaBumi: target 380 kg; perangkat yang masih layak diarahkan ke pakai ulang atau refurbish.<br><span class="pill" style="margin-top:6px">Korporat</span></div><div class="k" style="font-size:19px">22 Sep 2026</div><div>E-Waste School Movement, peluncuran di SMAN 68 Jakarta; sasaran sekitar 9.000 sekolah di DKI.<br><span class="pill" style="margin-top:6px">Pemerintah + sekolah</span></div><div class="k" style="font-size:19px">28 Sep 2026</div><div>Kerja sama dengan BRIN untuk menyiapkan dismantling hub dan formalisasi pekerja <span class="nw">e-waste</span> informal.<br><span class="pill" style="margin-top:6px">Pemerintah, riset</span></div></div>
+<p class="abs note" style="left:96px;top:930px;width:1050px">Sumber: Merahputih.com dan Metro TV (Jun 2026), Selular.id (Okt 2026), Katadata (Sep 2026). Dibaca 20 Des 2026.</p>
+<div class="abs card" style="left:1210px;top:380px;width:614px;height:560px;background:var(--forest);color:#F3F0E8">
+  <h2>Yang saya simpulkan</h2>
+  <p style="font-size:21px;margin-top:16px">1. Mitra korporat datang lewat CSR dan program karyawan; mereka butuh angka untuk laporan keberlanjutan.</p>
+  <p style="font-size:21px;margin-top:12px">2. Mitra pemerintah butuh jalur yang sesuai aturan B3 dan penghapusan barang milik negara.</p>
+  <p style="font-size:21px;margin-top:12px">3. Sekolah dan kampus adalah titik kumpul dan ruang edukasi.</p>
+  <p style="font-size:21px;margin-top:12px">4. Setiap segmen butuh proposal dan laporan yang berbeda, tetapi alur kesepakatannya bisa sama.</p>
+</div>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">Contoh kerja  |  14 / 20<i></i></span></div>
+</section><section class="slide">
+<svg class="abs" style="left:0px;top:0px;opacity:0.45" width="1920" height="330" viewBox="0 0 1920 330"><path d="M96 290 H1824" fill="none" stroke="var(--forest2)" stroke-width="3" stroke-linejoin="round"/><circle cx="96" cy="290" r="9" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="96" cy="290" r="2" fill="var(--forest2)"/><circle cx="740" cy="290" r="9" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="740" cy="290" r="2" fill="var(--forest2)"/><circle cx="1324" cy="290" r="9" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="1324" cy="290" r="2" fill="var(--forest2)"/></svg>
+<div class="abs" style="left:96px;top:96px"><span class="tag">Contoh kerja 2/6  |  Peta kebutuhan mitra</span></div>
+<h1 class="abs" style="left:96px;top:160px;width:1500px;font-size:54px">Tiga segmen, tiga kebutuhan berbeda. Saya mulai dari kebutuhan, bukan dari brosur.</h1>
+<div class="abs card" style="left:96px;top:330px;width:620px;height:560px"><h2 style="font-size:36px">Korporat</h2><div class="mono" style="font-size:17px;color:var(--forest2);margin-top:20px">Kebutuhan</div><p style="font-size:23px">Pelepasan aset TI yang aman (data), bukti pengelolaan untuk laporan keberlanjutan, program karyawan.</p><div class="mono" style="font-size:17px;color:var(--forest2);margin-top:18px">Pintu masuk</div><p style="font-size:23px">General Affairs, Procurement, CSR atau ESG</p><div class="mono" style="font-size:17px;color:var(--forest2);margin-top:18px">Dokumen yang diminta</div><p style="font-size:23px">Registrasi vendor, penawaran jasa, PKS, berita acara pemusnahan data</p><div class="mono" style="font-size:17px;color:var(--forest2);margin-top:18px">Paket yang cocok</div><p style="font-size:23px;font-weight:700;color:var(--forest)">B. Aset TI Kantor</p></div><div class="abs card" style="left:740px;top:330px;width:560px;height:560px"><h2 style="font-size:36px">Pemerintah</h2><div class="mono" style="font-size:17px;color:var(--forest2);margin-top:20px">Kebutuhan</div><p style="font-size:23px">Penghapusan barang milik negara yang rusak atau usang, pengelolaan limbah B3 lewat pengolah berizin, program warga.</p><div class="mono" style="font-size:17px;color:var(--forest2);margin-top:18px">Pintu masuk</div><p style="font-size:23px">Pengelola BMN, dinas lingkungan hidup, kecamatan</p><div class="mono" style="font-size:17px;color:var(--forest2);margin-top:18px">Dokumen yang diminta</div><p style="font-size:23px">MoU atau PKS, berita acara, dukungan berkas penghapusan</p><div class="mono" style="font-size:17px;color:var(--forest2);margin-top:18px">Paket yang cocok</div><p style="font-size:23px;font-weight:700;color:var(--forest)">C. Program Wilayah</p></div><div class="abs card" style="left:1324px;top:330px;width:500px;height:560px"><h2 style="font-size:36px">Institusi pendidikan</h2><div class="mono" style="font-size:17px;color:var(--forest2);margin-top:20px">Kebutuhan</div><p style="font-size:23px">Dropbox, edukasi siswa atau mahasiswa, data berat terkumpul untuk program sekolah.</p><div class="mono" style="font-size:17px;color:var(--forest2);margin-top:18px">Pintu masuk</div><p style="font-size:23px">Kepala sekolah, wakasek kesiswaan, rektorat</p><div class="mono" style="font-size:17px;color:var(--forest2);margin-top:18px">Dokumen yang diminta</div><p style="font-size:23px">Surat kerja sama, jadwal angkut, materi edukasi</p><div class="mono" style="font-size:17px;color:var(--forest2);margin-top:18px">Paket yang cocok</div><p style="font-size:23px;font-weight:700;color:var(--forest)">A. Titik Kumpul</p></div>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">Contoh kerja  |  15 / 20<i></i></span></div>
+</section><section class="slide">
+<div class="abs" style="left:96px;top:80px"><span class="tag">Contoh kerja 3/6  |  Prioritas</span></div>
+<h1 class="abs" style="left:96px;top:140px;width:1500px;font-size:52px">12 calon mitra dinilai dengan 5 kriteria berbobot; 4 teratas didekati lebih dulu.</h1>
+<div class="abs" style="left:96px;top:300px;width:1728px">
+<table class="t" style="font-size:18px"><tr><th style="width:90px">Kode</th><th>Calon mitra (fiktif)</th><th style="text-align:center;font-size:16px;width:130px">Volume perangkat<br>30%</th><th style="text-align:center;font-size:16px;width:130px">Kewajiban pelaporan atau ESG<br>20%</th><th style="text-align:center;font-size:16px;width:130px">Akses pengambil keputusan<br>20%</th><th style="text-align:center;font-size:16px;width:130px">Kesiapan anggaran<br>15%</th><th style="text-align:center;font-size:16px;width:130px">Potensi edukasi<br>15%</th><th style="width:330px">Skor (0-100)</th></tr><tr><td class="mono" style="font-size:17px">K-02</td><td>Perusahaan telekomunikasi</td><td style="text-align:center">5</td><td style="text-align:center">5</td><td style="text-align:center">4</td><td style="text-align:center">4</td><td style="text-align:center">4</td><td><div style="display:flex;align-items:center;gap:10px"><div class="bar hi" style="width:198px;height:18px"></div><b style="color:var(--copper)">90</b></div></td></tr><tr><td class="mono" style="font-size:17px">K-01</td><td>Bank swasta, kantor pusat</td><td style="text-align:center">5</td><td style="text-align:center">5</td><td style="text-align:center">3</td><td style="text-align:center">4</td><td style="text-align:center">3</td><td><div style="display:flex;align-items:center;gap:10px"><div class="bar hi" style="width:182px;height:18px"></div><b style="color:var(--copper)">83</b></div></td></tr><tr><td class="mono" style="font-size:17px">K-05</td><td>Jaringan ritel elektronik</td><td style="text-align:center">5</td><td style="text-align:center">3</td><td style="text-align:center">3</td><td style="text-align:center">3</td><td style="text-align:center">4</td><td><div style="display:flex;align-items:center;gap:10px"><div class="bar hi" style="width:165px;height:18px"></div><b style="color:var(--copper)">75</b></div></td></tr><tr><td class="mono" style="font-size:17px">K-03</td><td>Produsen FMCG, kantor dan pabrik</td><td style="text-align:center">4</td><td style="text-align:center">4</td><td style="text-align:center">3</td><td style="text-align:center">4</td><td style="text-align:center">3</td><td><div style="display:flex;align-items:center;gap:10px"><div class="bar hi" style="width:160px;height:18px"></div><b style="color:var(--copper)">73</b></div></td></tr><tr><td class="mono" style="font-size:17px">S-01</td><td>Universitas swasta</td><td style="text-align:center">4</td><td style="text-align:center">3</td><td style="text-align:center">3</td><td style="text-align:center">3</td><td style="text-align:center">5</td><td><div style="display:flex;align-items:center;gap:10px"><div class="bar" style="width:158px;height:18px"></div><b style="color:var(--ink)">72</b></div></td></tr><tr><td class="mono" style="font-size:17px">K-04</td><td>Perusahaan rintisan teknologi</td><td style="text-align:center">3</td><td style="text-align:center">3</td><td style="text-align:center">5</td><td style="text-align:center">3</td><td style="text-align:center">4</td><td><div style="display:flex;align-items:center;gap:10px"><div class="bar" style="width:156px;height:18px"></div><b style="color:var(--ink)">71</b></div></td></tr><tr><td class="mono" style="font-size:17px">P-01</td><td>Kantor wali kota administrasi</td><td style="text-align:center">4</td><td style="text-align:center">4</td><td style="text-align:center">2</td><td style="text-align:center">3</td><td style="text-align:center">4</td><td><div style="display:flex;align-items:center;gap:10px"><div class="bar" style="width:151px;height:18px"></div><b style="color:var(--ink)">69</b></div></td></tr><tr><td class="mono" style="font-size:17px">S-03</td><td>Politeknik</td><td style="text-align:center">3</td><td style="text-align:center">2</td><td style="text-align:center">4</td><td style="text-align:center">2</td><td style="text-align:center">5</td><td><div style="display:flex;align-items:center;gap:10px"><div class="bar" style="width:138px;height:18px"></div><b style="color:var(--ink)">63</b></div></td></tr><tr><td class="mono" style="font-size:17px">P-03</td><td>Rumah sakit daerah</td><td style="text-align:center">4</td><td style="text-align:center">4</td><td style="text-align:center">2</td><td style="text-align:center">3</td><td style="text-align:center">2</td><td><div style="display:flex;align-items:center;gap:10px"><div class="bar" style="width:138px;height:18px"></div><b style="color:var(--ink)">63</b></div></td></tr><tr><td class="mono" style="font-size:17px">P-02</td><td>Kantor kecamatan</td><td style="text-align:center">2</td><td style="text-align:center">3</td><td style="text-align:center">4</td><td style="text-align:center">2</td><td style="text-align:center">4</td><td><div style="display:flex;align-items:center;gap:10px"><div class="bar" style="width:127px;height:18px"></div><b style="color:var(--ink)">58</b></div></td></tr><tr><td class="mono" style="font-size:17px">P-04</td><td>Suku dinas pendidikan</td><td style="text-align:center">2</td><td style="text-align:center">3</td><td style="text-align:center">3</td><td style="text-align:center">2</td><td style="text-align:center">5</td><td><div style="display:flex;align-items:center;gap:10px"><div class="bar" style="width:125px;height:18px"></div><b style="color:var(--ink)">57</b></div></td></tr><tr><td class="mono" style="font-size:17px">S-02</td><td>SMA negeri</td><td style="text-align:center">2</td><td style="text-align:center">2</td><td style="text-align:center">4</td><td style="text-align:center">1</td><td style="text-align:center">5</td><td><div style="display:flex;align-items:center;gap:10px"><div class="bar" style="width:118px;height:18px"></div><b style="color:var(--ink)">54</b></div></td></tr></table>
+</div>
+<p class="abs note" style="left:96px;top:1000px;width:1400px">Data ilustrasi. Skor 1-5 per kriteria, dikali bobot. K = korporat, P = pemerintah, S = institusi pendidikan.</p>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">Contoh kerja  |  16 / 20<i></i></span></div>
+</section><section class="slide">
+<div class="abs" style="left:96px;top:96px"><span class="tag">Contoh kerja 4/6  |  Paket dan proposal</span></div>
+<h1 class="abs" style="left:96px;top:160px;width:1500px;font-size:54px">Tiga paket kerja sama, satu kerangka proposal 8 bagian.</h1>
+<div class="abs card" style="left:96px;top:330px;width:900px;height:185px;display:flex;gap:28px"><div class="disp" style="font-size:90px;font-weight:700;color:var(--forest2);line-height:.9;width:70px">A</div><div><h2>Paket Titik Kumpul</h2><div class="mono" style="font-size:16px;color:var(--forest2);margin-top:4px">Institusi pendidikan, kantor kecil</div><p style="font-size:20px;margin-top:8px">Dropbox, jadwal angkut, 1 sesi edukasi per semester, laporan berat per kuartal.</p></div></div><div class="abs card" style="left:96px;top:535px;width:900px;height:185px;display:flex;gap:28px"><div class="disp" style="font-size:90px;font-weight:700;color:var(--forest2);line-height:.9;width:70px">B</div><div><h2>Paket Aset TI Kantor</h2><div class="mono" style="font-size:16px;color:var(--forest2);margin-top:4px">Korporat</div><p style="font-size:20px;margin-top:8px">Pendataan aset, penjemputan terjadwal, pemusnahan data dengan berita acara, laporan untuk laporan keberlanjutan.</p></div></div><div class="abs card" style="left:96px;top:740px;width:900px;height:185px;display:flex;gap:28px"><div class="disp" style="font-size:90px;font-weight:700;color:var(--forest2);line-height:.9;width:70px">C</div><div><h2>Paket Program Wilayah</h2><div class="mono" style="font-size:16px;color:var(--forest2);margin-top:4px">Pemerintah</div><p style="font-size:20px;margin-top:8px">Titik kumpul publik, kampanye warga, dukungan berkas penghapusan BMN, laporan ke dinas.</p></div></div>
+<div class="abs" style="left:1060px;top:330px;width:764px">
+  <h2>Kerangka proposal</h2>
+  <div style="margin-top:12px;border-top:2px solid var(--forest)"><div style="display:flex;gap:16px;padding:11px 0;border-bottom:1px solid var(--rule)"><span class="mono cu" style="font-size:18px;width:34px">01</span><span style="font-size:21px">Latar dan kebutuhan mitra</span></div><div style="display:flex;gap:16px;padding:11px 0;border-bottom:1px solid var(--rule)"><span class="mono cu" style="font-size:18px;width:34px">02</span><span style="font-size:21px">Tujuan bersama</span></div><div style="display:flex;gap:16px;padding:11px 0;border-bottom:1px solid var(--rule)"><span class="mono cu" style="font-size:18px;width:34px">03</span><span style="font-size:21px">Lingkup layanan</span></div><div style="display:flex;gap:16px;padding:11px 0;border-bottom:1px solid var(--rule)"><span class="mono cu" style="font-size:18px;width:34px">04</span><span style="font-size:21px">Alur operasional dan kepatuhan</span></div><div style="display:flex;gap:16px;padding:11px 0;border-bottom:1px solid var(--rule)"><span class="mono cu" style="font-size:18px;width:34px">05</span><span style="font-size:21px">Linimasa</span></div><div style="display:flex;gap:16px;padding:11px 0;border-bottom:1px solid var(--rule)"><span class="mono cu" style="font-size:18px;width:34px">06</span><span style="font-size:21px">Biaya dan skema kerja sama</span></div><div style="display:flex;gap:16px;padding:11px 0;border-bottom:1px solid var(--rule)"><span class="mono cu" style="font-size:18px;width:34px">07</span><span style="font-size:21px">Indikator dan laporan</span></div><div style="display:flex;gap:16px;padding:11px 0;border-bottom:1px solid var(--rule)"><span class="mono cu" style="font-size:18px;width:34px">08</span><span style="font-size:21px">Langkah berikutnya</span></div></div>
+  <p class="note" style="margin-top:14px">Biaya disusun setelah survei volume perangkat di lokasi mitra. Bagian 4 memuat pengolah berizin dan dokumen yang diterima mitra.</p>
+</div>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">Contoh kerja  |  17 / 20<i></i></span></div>
+</section><section class="slide">
+<div class="abs" style="left:96px;top:96px"><span class="tag">Contoh kerja 5/6  |  Alur kesepakatan</span></div>
+<h1 class="abs" style="left:96px;top:160px;width:1500px;font-size:54px">Enam tahap dengan tindak lanjut terjadwal, agar tidak ada calon mitra yang menggantung.</h1>
+<svg class="abs" style="left:0px;top:340px;opacity:0.7" width="1920" height="50" viewBox="0 0 1920 50"><path d="M110 25 H1830" fill="none" stroke="var(--forest2)" stroke-width="3" stroke-linejoin="round"/><circle cx="110" cy="25" r="12" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="110" cy="25" r="5" fill="var(--forest2)"/><circle cx="400" cy="25" r="12" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="400" cy="25" r="5" fill="var(--forest2)"/><circle cx="690" cy="25" r="12" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="690" cy="25" r="5" fill="var(--forest2)"/><circle cx="980" cy="25" r="12" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="980" cy="25" r="5" fill="var(--forest2)"/><circle cx="1270" cy="25" r="12" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="1270" cy="25" r="5" fill="var(--forest2)"/><circle cx="1560" cy="25" r="12" fill="none" stroke="var(--forest2)" stroke-width="3"/><circle cx="1560" cy="25" r="5" fill="var(--forest2)"/></svg>
+<div class="abs" style="left:96px;top:395px;width:270px"><div class="mono cu" style="font-size:20px;font-weight:500">01</div><div class="disp" style="font-size:27px;font-weight:600;color:var(--forest);margin-top:4px;line-height:1.15">Riset mitra</div></div><div class="abs" style="left:386px;top:395px;width:270px"><div class="mono cu" style="font-size:20px;font-weight:500">02</div><div class="disp" style="font-size:27px;font-weight:600;color:var(--forest);margin-top:4px;line-height:1.15">Pertemuan kebutuhan</div></div><div class="abs" style="left:676px;top:395px;width:270px"><div class="mono cu" style="font-size:20px;font-weight:500">03</div><div class="disp" style="font-size:27px;font-weight:600;color:var(--forest);margin-top:4px;line-height:1.15">Proposal dan presentasi</div></div><div class="abs" style="left:966px;top:395px;width:270px"><div class="mono cu" style="font-size:20px;font-weight:500">04</div><div class="disp" style="font-size:27px;font-weight:600;color:var(--forest);margin-top:4px;line-height:1.15">Negosiasi</div></div><div class="abs" style="left:1256px;top:395px;width:270px"><div class="mono cu" style="font-size:20px;font-weight:500">05</div><div class="disp" style="font-size:27px;font-weight:600;color:var(--forest);margin-top:4px;line-height:1.15">Perjanjian (MoU atau PKS)</div></div><div class="abs" style="left:1546px;top:395px;width:270px"><div class="mono cu" style="font-size:20px;font-weight:500">06</div><div class="disp" style="font-size:27px;font-weight:600;color:var(--forest);margin-top:4px;line-height:1.15">Implementasi dan laporan</div></div>
+<div class="abs card" style="left:96px;top:540px;width:820px;height:440px">
+  <h2>Tindak lanjut 3 kali dalam 14 hari</h2>
+  <div class="case" style="grid-template-columns:110px 1fr;margin-top:14px">
+    <div class="k">H+1</div><div>Ringkasan pertemuan dan kebutuhan yang saya tangkap, minta koreksi.</div>
+    <div class="k">H+5</div><div>Proposal yang disesuaikan dengan paket A, B, atau C.</div>
+    <div class="k">H+14</div><div>Ajakan keputusan: jadwal penandatanganan atau uji coba satu bulan.</div>
+  </div>
+</div>
+<div class="abs card" style="left:946px;top:540px;width:878px;height:440px;background:var(--forest);color:#F3F0E8">
+  <h2>Lembar negosiasi</h2>
+  <p style="font-size:20px;margin-top:12px"><b>Target</b> dan <b>batas</b> ditetapkan sebelum rapat, bersama atasan.</p>
+  <p style="font-size:20px;margin-top:10px"><b>5 konsesi</b> yang boleh ditawarkan, dari yang paling murah bagi EwasteRJ:</p>
+  <div class="case" style="grid-template-columns:50px 1fr;margin-top:10px;border-top-color:#CFE0D6">
+    <div class="k" style="color:#E39A63;padding-top:9px">1</div><div style="padding:7px 0;font-size:20px">Jadwal angkut yang lebih fleksibel</div>
+    <div class="k" style="color:#E39A63;padding-top:9px">2</div><div style="padding:7px 0;font-size:20px">Sesi edukasi karyawan tambahan</div>
+    <div class="k" style="color:#E39A63;padding-top:9px">3</div><div style="padding:7px 0;font-size:20px">Penyebutan mitra di kanal EwasteRJ</div>
+    <div class="k" style="color:#E39A63;padding-top:9px">4</div><div style="padding:7px 0;font-size:20px">Laporan bulanan, bukan kuartalan</div>
+    <div class="k" style="color:#E39A63;padding-top:9px">5</div><div style="padding:7px 0;font-size:20px">Kontrak lebih panjang, harga satuan lebih rendah</div>
+  </div>
+</div>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">Contoh kerja  |  18 / 20<i></i></span></div>
+</section><section class="slide">
+<div class="abs" style="left:96px;top:96px"><span class="tag">Contoh kerja 6/6  |  Laporan kemitraan</span></div>
+<h1 class="abs" style="left:96px;top:160px;width:1500px;font-size:54px">Laporan kuartalan 6 indikator yang bisa langsung masuk laporan keberlanjutan mitra.</h1>
+<div class="abs card" style="left:96px;top:380px;width:310px;height:230px"><div class="mono" style="font-size:16px;color:var(--forest2)">01  Berat terkumpul</div><div class="num" style="font-size:58px;margin-top:16px">1.240 kg</div><p style="font-size:18px;margin-top:10px" class="muted">per kategori perangkat</p></div><div class="abs card" style="left:426px;top:380px;width:310px;height:230px"><div class="mono" style="font-size:16px;color:var(--forest2)">02  Unit perangkat</div><div class="num" style="font-size:58px;margin-top:16px">386 unit</div><p style="font-size:18px;margin-top:10px" class="muted">laptop, monitor, ponsel, lain-lain</p></div><div class="abs card" style="left:756px;top:380px;width:310px;height:230px"><div class="mono" style="font-size:16px;color:var(--forest2)">03  Diteruskan ke pengolah berizin</div><div class="num" style="font-size:58px;margin-top:16px">100%</div><p style="font-size:18px;margin-top:10px" class="muted">dengan nomor manifes</p></div><div class="abs card" style="left:96px;top:630px;width:310px;height:230px"><div class="mono" style="font-size:16px;color:var(--forest2)">04  Pemusnahan data</div><div class="num" style="font-size:58px;margin-top:16px">142 unit</div><p style="font-size:18px;margin-top:10px" class="muted">dengan berita acara</p></div><div class="abs card" style="left:426px;top:630px;width:310px;height:230px"><div class="mono" style="font-size:16px;color:var(--forest2)">05  Peserta edukasi</div><div class="num" style="font-size:58px;margin-top:16px">95 orang</div><p style="font-size:18px;margin-top:10px" class="muted">2 sesi karyawan</p></div><div class="abs card" style="left:756px;top:630px;width:310px;height:230px"><div class="mono" style="font-size:16px;color:var(--forest2)">06  Layak pakai ulang</div><div class="num" style="font-size:58px;margin-top:16px">31 unit</div><p style="font-size:18px;margin-top:10px" class="muted">diarahkan ke refurbish</p></div>
+<div class="abs card" style="left:1116px;top:380px;width:708px;height:480px">
+  <h2>Mitra K-02, Kuartal I (contoh)</h2>
+  <p class="mono" style="font-size:16px;color:var(--forest2);margin-top:6px">Berat terkumpul per bulan</p>
+  <div style="display:flex;align-items:center;gap:14px;margin-top:18px"><span class="mono" style="width:50px;font-size:18px">Jan</span><div class="bar" style="width:320px"></div><b class="" style="font-size:20px">320 kg</b></div><div style="display:flex;align-items:center;gap:14px;margin-top:18px"><span class="mono" style="width:50px;font-size:18px">Feb</span><div class="bar" style="width:410px"></div><b class="" style="font-size:20px">410 kg</b></div><div style="display:flex;align-items:center;gap:14px;margin-top:18px"><span class="mono" style="width:50px;font-size:18px">Mar</span><div class="bar hi" style="width:510px"></div><b class="cu" style="font-size:20px">510 kg</b></div>
+  <p style="font-size:20px;margin-top:26px"><b>Catatan untuk mitra:</b> volume naik setelah sesi edukasi Februari; usulan kuartal II: tambah 1 titik kumpul di lantai kantor yang belum terjangkau.</p>
+</div>
+<p class="abs note" style="left:96px;top:900px;width:1600px">Seluruh angka pada slide ini adalah ilustrasi untuk menunjukkan format laporan, bukan data EwasteRJ atau mitranya.</p>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">Contoh kerja  |  19 / 20<i></i></span></div>
+</section><section class="slide dark">
+<div class="bg"><img src="img/eco-gate.jpg" style="opacity:.14"></div>
+<svg class="abs" style="left:0px;top:0px;opacity:0.7" width="1920" height="1080" viewBox="0 0 1920 1080"><path d="M96 640 H900 V760 H1824" fill="none" stroke="#E39A63" stroke-width="3" stroke-linejoin="round"/><circle cx="900" cy="640" r="12" fill="none" stroke="#E39A63" stroke-width="3"/><circle cx="900" cy="640" r="5" fill="#E39A63"/><circle cx="1824" cy="760" r="12" fill="none" stroke="#E39A63" stroke-width="3"/><circle cx="1824" cy="760" r="5" fill="#E39A63"/></svg>
+<h1 class="abs" style="left:96px;top:150px;width:1220px;font-size:84px">Proposal mitra pertama bisa saya siapkan di minggu pertama.</h1>
+<p class="abs" style="left:96px;top:440px;width:1100px;font-size:26px;color:#CFE0D6">Langkah yang saya usulkan: satu sesi 30 menit untuk memilih satu calon mitra dari pipeline EwasteRJ, lalu saya susun peta kebutuhan dan draf proposalnya memakai kerangka di slide 17.</p>
+<div class="abs" style="left:96px;top:800px">
+  <div class="disp" style="font-size:40px;font-weight:700">Les' Aullian Achmad Argito</div>
+  <div style="font-size:24px;margin-top:10px;color:#CFE0D6">lesargito@gmail.com  |  linkedin.com/in/lesaullianachmadargito</div>
+</div>
+<div class="ph" style="left:1380px;top:120px;width:444px;height:300px"><img src="img/wri-speak.jpg" style="object-position:45% 30%"></div>
+<div class="foot" style="left:96px"><span>Les' Aullian Achmad Argito  |  Portofolio Strategic Communications & Partnership</span><span class="pg">20 / 20<i></i></span></div>
+</section></div><script>function fit(){var z=Math.min(1,(window.innerWidth-24)/1920);document.querySelectorAll('.slide').forEach(function(s){s.style.zoom=z;});}
+window.addEventListener('resize',fit);fit();</script></body></html>
